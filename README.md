@@ -18,19 +18,21 @@ Funcionalidades principales
 - Elegir el tipo de piso (madera, cerámico, alfombra)
 - Guardar y cargar distribuciones personalizadas
 
-Stack tecnológico
-| Capa | Tecnología |
+Stack tecnológico <br>
 
-| Frontend VR | Unity + C# + Meta XR SDK |
-| Lentes | Meta Quest 3S |
-| Backend | FastAPI + Python |
-| Base de datos | PostgreSQL (Supabase) |
-| Storage | Supabase Storage |
-| Control de versiones | GitHub |
+| Capa | Tecnología | <br> 
 
-Equipo
-| Integrante | Rol |
+| Frontend VR | Unity + C# + Meta XR SDK | <br>
+| Lentes | Meta Quest 3S | <br>
+| Backend | FastAPI + Python | <br>
+| Base de datos | PostgreSQL (Supabase) | <br>
+| Storage | Supabase Storage | <br>
+| Control de versiones | GitHub | <br>
 
-| Nicolás Segovia | Product Owner |
-| Cesar Gacitua | Scrum Master |
-| Marcelo TApia | Desarrollador Full Stack |
+Equipo <br>
+
+| Integrante | Rol | <br>
+
+| Nicolás Segovia | Product Owner | <br>
+| Cesar Gacitua | Scrum Master | <br>
+| Marcelo TApia | Desarrollador Full Stack | <br>
